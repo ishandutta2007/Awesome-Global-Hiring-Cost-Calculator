@@ -128,6 +128,17 @@ This repository tracks leading **SaaS Employer of Record (EOR) platforms** and *
 
 ---
 
+## 💖 Support
+
+Thank you for exploring **Awesome Global Hiring Cost Calculator**! If you find this directory helpful, please consider:
+
+- ⭐ **Starring** the repository on GitHub
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your People Ops, Finance, or Engineering teams
+- ☕ **Buying a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+---
+
 ## ⚠️ Disclaimer
 
 This list is for informational and educational purposes only. Statutory tax rates, social security caps, mandatory benefits, and SaaS pricing change frequently—always verify with official government sources, local legal counsel, or the respective platform before making hiring or budgeting decisions.
