@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Deel Global Hiring Toolkit](https://deel.com)**  
-
-  Interactive global hiring suite featuring real-time employee cost calculators, international salary insights, misclassification assessments, and country-by-country labor law guides across 150+ countries.
-
-
-
-- **[Remote Employee Cost Calculator](https://remote.com)**  
-
-  Global employment cost estimator breaking down statutory employer taxes, social contributions, mandatory benefits, and EOR fees across dozens of international hiring markets.
-
-
-
-- **[Oyster Global Employment Cost Calculator](https://oysterhr.com)**  
-
-  Multi-country hiring budget calculator computing total employer burden, statutory minimums, and localized benefit costs across 180+ countries in real time.
-
-
-
-- **[Papaya Global CountryPedia & Cost Calculator](https://papayaglobal.com)**  
-
-  Enterprise workforce intelligence portal and employer cost simulator detailing statutory social charges, payroll taxes, severance rules, and mandatory allowances worldwide.
-
-
-
-- **[Velocity Global (Pebl) Global Cost Calculator](https://velocityglobal.com)**  
-
-  International expansion and workforce cost estimator modeling employer burden rates, local tax obligations, and EOR vs. entity setup costs across 185+ countries.
-
-
-
-- **[Multiplier Global Employment Cost Calculator](https://usemultiplier.com)**  
-
-  Real-time international hiring cost calculator computing employer taxes, statutory pension/healthcare contributions, and localized payroll expenses in 150+ countries.
-
-
-
-- **[Globalization Partners (G-P Meridian / Gia)](https://globalization-partners.com)**  
-
-  AI-powered global growth platform providing instant country-specific employment cost estimates, statutory compliance checklists, and international hiring comparisons.
-
-
-
-- **[Safeguard Global](https://safeguardglobal.com)**  
-
-  Global workforce expansion and payroll platform offering total employment cost modeling, country compliance profiles, and multi-currency workforce budgeting.
-
-
-
-- **[Rippling Global Cost Calculator](https://rippling.com)**  
-
-  Unified global workforce platform providing country-by-country employer burden breakdowns, tax rate tables, and localized onboarding cost projections.
-
-
-
-- **[Atlas HXM](https://atlashxm.com)**  
-
-  Direct Employer of Record platform featuring country hiring guides, total employer cost calculators, and localized statutory benefits benchmarking across 160+ countries.
+| Platform | Description | Starting Price | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Deel Global Hiring Toolkit](https://deel.com)** | Interactive global hiring suite featuring real-time employee cost calculators, international salary insights, misclassification assessments, and country-by-country labor law guides across 150+ countries. | `$49/contractor/mo` (Contractor Management); `$599/employee/mo` (EOR); `$29/employee/mo` (Global Payroll) | Free Deel HRIS for small teams; no self-serve free trial for EOR/Contractor (demo required) |
+| **[Remote Employee Cost Calculator](https://remote.com)** | Global employment cost estimator breaking down statutory employer taxes, social contributions, mandatory benefits, and EOR fees across dozens of international hiring markets. | `$29/contractor/mo` (Contractor Management); `$599/employee/mo` (EOR, annual) | Free HRIS plan for direct employees; 30-day free trial for Contractor Management (no free trial for EOR) |
+| **[Oyster Global Employment Cost Calculator](https://oysterhr.com)** | Multi-country hiring budget calculator computing total employer burden, statutory minimums, and localized benefit costs across 180+ countries in real time. | `$29/contractor/mo` (Contractor); `$599/employee/mo` (EOR, annual) | Free account & cost calculators; 30-day free trial for Contractor Management (no free trial for EOR) |
+| **[Papaya Global CountryPedia & Cost Calculator](https://papayaglobal.com)** | Enterprise workforce intelligence portal and employer cost simulator detailing statutory social charges, payroll taxes, severance rules, and mandatory allowances worldwide. | `$5–$30/contractor/mo` (Contractor); `$499–$599/employee/mo` (EOR); `$29/employee/mo` (Payroll Plus) | No permanent free plan or self-serve free trial (custom demo/consultation only) |
+| **[Velocity Global (Pebl) Global Cost Calculator](https://velocityglobal.com)** | International expansion and workforce cost estimator modeling employer burden rates, local tax obligations, and EOR vs. entity setup costs across 185+ countries. | `$399/employee/mo` (EOR, billed monthly) | No permanent free plan or self-serve free trial (custom demo/consultation only) |
+| **[Multiplier Global Employment Cost Calculator](https://usemultiplier.com)** | Real-time international hiring cost calculator computing employer taxes, statutory pension/healthcare contributions, and localized payroll expenses in 150+ countries. | `$40/contractor/mo` (Contractor, annual); `$459/employee/mo` (EOR Core, annual) | No permanent free plan or self-serve free trial on core EOR/payroll (demo required) |
+| **[Globalization Partners (G-P Meridian / Gia)](https://globalization-partners.com)** | AI-powered global growth platform providing instant country-specific employment cost estimates, statutory compliance checklists, and international hiring comparisons. | `$39/contractor/mo` (G-P Contractor); `$599/employee/mo` (G-P EOR) | 14-day free trial for G-P Gia AI assistant; no self-serve free trial for EOR (demo required) |
+| **[Safeguard Global](https://safeguardglobal.com)** | Global workforce expansion and payroll platform offering total employment cost modeling, country compliance profiles, and multi-currency workforce budgeting. | `$10/contractor/mo` (1–10 contractors) or `$5/contractor/mo` (11+); `$699/employee/mo` (EOR baseline) | No permanent free plan or self-serve free trial (custom demo/consultation only) |
+| **[Rippling Global Cost Calculator](https://rippling.com)** | Unified global workforce platform providing country-by-country employer burden breakdowns, tax rate tables, and localized onboarding cost projections. | `$8/employee/mo` (Core platform base + monthly fee); `$499–$599+/employee/mo` (EOR) | No permanent free plan or broad free trial (demo required; occasional VC-partnered startup promos) |
+| **[Atlas HXM](https://atlashxm.com)** | Direct Employer of Record platform featuring country hiring guides, total employer cost calculators, and localized statutory benefits benchmarking across 160+ countries. | `$199/contractor/mo` (AOR/Contractor); `$599/employee/mo` (EOR, 1–5 employees) | No permanent free plan or self-serve free trial (custom demo/consultation only) |
 
 
 
