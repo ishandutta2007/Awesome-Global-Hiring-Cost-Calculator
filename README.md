@@ -59,54 +59,54 @@ This repository tracks leading **SaaS Employer of Record (EOR) platforms** and *
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub Stars_Count (descending). Click any Stars_Badge to view the repository's stargazers.*
 
-- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+- **[Apache Superset (`apache/superset`)](https://github.com/apache/superset)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
   Open-source enterprise business intelligence and data visualization platform used to model global headcount costs, regional employer tax burdens, and multi-currency hiring forecasts.
 
-- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
+- **[NocoDB (`nocodb/nocodb`)](https://github.com/nocodb/nocodb)** [![GitHub_Stars](https://img.shields.io/github/stars/nocodb/nocodb?style=social&color=white)](https://github.com/nocodb/nocodb/stargazers)  
   Open-source smart spreadsheet and database platform ideal for maintaining country-by-country labor law tables, statutory employer contribution rates, and EOR fee comparisons.
 
-- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Edition (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   Modular open-source enterprise suite supporting country-specific salary rule engines, employer social security calculations, and total cost-to-company (CTC) budgeting.
 
-- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+- **[Metabase (`metabase/metabase`)](https://github.com/metabase/metabase)** [![GitHub_Stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
   Open-source BI and analytics tool for building interactive global payroll dashboards, department headcount budgets, and FX-adjusted compensation reports.
 
-- **[Streamlit (`streamlit/streamlit`)](https://github.com/streamlit/streamlit)** [![GitHub stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
+- **[Streamlit (`streamlit/streamlit`)](https://github.com/streamlit/streamlit)** [![GitHub_Stars](https://img.shields.io/github/stars/streamlit/streamlit?style=social&color=white)](https://github.com/streamlit/streamlit/stargazers)  
   Python framework for rapidly turning OpenFisca, PolicyEngine, or custom pandas tax models into interactive web-based Global Hiring Cost Calculators.
 
-- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+- **[ERPNext (`frappe/erpnext`)](https://github.com/frappe/erpnext)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
   Full-featured open-source ERP integrating multi-entity global headcount budgeting, multi-currency FX conversion rates, cost-center accounting, and statutory payroll simulations.
 
-- **[Appsmith (`appsmithorg/appsmith`)](https://github.com/appsmithorg/appsmith)** [![GitHub stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
+- **[Appsmith (`appsmithorg/appsmith`)](https://github.com/appsmithorg/appsmith)** [![GitHub_Stars](https://img.shields.io/github/stars/appsmithorg/appsmith?style=social&color=white)](https://github.com/appsmithorg/appsmith/stargazers)  
   Open-source low-code internal tool builder for creating custom People Ops & Finance global hiring cost calculators connected to PostgreSQL, REST APIs, and FX feeds.
 
-- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
+- **[Akaunting (`akaunting/akaunting`)](https://github.com/akaunting/akaunting)** [![GitHub_Stars](https://img.shields.io/github/stars/akaunting/akaunting?style=social&color=white)](https://github.com/akaunting/akaunting/stargazers)  
   Open-source accounting software supporting multi-currency contractor expense tracking, international vendor payouts, and small-team global payroll budgeting.
 
-- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   Full-featured open-source HR and payroll suite supporting multi-company salary structures, statutory employer contributions, income tax slabs, and multi-currency CTC modeling.
 
-- **[Frankfurter (`lineofflight/frankfurter`)](https://github.com/lineofflight/frankfurter)** [![GitHub stars](https://img.shields.io/github/stars/lineofflight/frankfurter?style=social&color=white)](https://github.com/lineofflight/frankfurter/stargazers)  
+- **[Frankfurter (`lineofflight/frankfurter`)](https://github.com/lineofflight/frankfurter)** [![GitHub_Stars](https://img.shields.io/github/stars/lineofflight/frankfurter?style=social&color=white)](https://github.com/lineofflight/frankfurter/stargazers)  
   Free, open-source currency exchange rate API (backed by European Central Bank reference rates) for real-time and historical multi-currency salary & payroll FX conversions.
 
-- **[Horilla HR (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
+- **[Horilla HR (`horilla-opensource/horilla`)](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers)  
   Free, open-source Python/Django HR software featuring configurable allowance, deduction, and employer contribution rules for calculating total employee compensation costs.
 
-- **[OrangeHRM (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   Open-source HR management system providing employee compensation tracking, leave/time-off rules, and multi-location workforce administration.
 
-- **[Tax-Calculator (`PSLmodels/Tax-Calculator`)](https://github.com/PSLmodels/Tax-Calculator)** [![GitHub stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers)  
+- **[Tax-Calculator (`PSLmodels/Tax-Calculator`)](https://github.com/PSLmodels/Tax-Calculator)** [![GitHub_Stars](https://img.shields.io/github/stars/PSLmodels/Tax-Calculator?style=social&color=white)](https://github.com/PSLmodels/Tax-Calculator/stargazers)  
   Open-source microsimulation model for evaluating federal payroll taxes, FICA/social security employer burdens, and statutory tax liabilities.
 
-- **[OpenFisca (`openfisca/openfisca-core`)](https://github.com/openfisca/openfisca-core)** [![GitHub stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
+- **[OpenFisca (`openfisca/openfisca-core`)](https://github.com/openfisca/openfisca-core)** [![GitHub_Stars](https://img.shields.io/github/stars/openfisca/openfisca-core?style=social&color=white)](https://github.com/openfisca/openfisca-core/stargazers)  
   Open-source microsimulation engine transforming national tax, social security contribution, and labor benefit legislation into programmable Python models for accurate gross-to-net and employer-cost calculations.
 
-- **[Payroll Engine (`Payroll-Engine/PayrollEngine`)](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
+- **[Payroll Engine (`Payroll-Engine/PayrollEngine`)](https://github.com/Payroll-Engine/PayrollEngine)** [![GitHub_Stars](https://img.shields.io/github/stars/Payroll-Engine/PayrollEngine?style=social&color=white)](https://github.com/Payroll-Engine/PayrollEngine/stargazers)  
   Open-source, regulation-driven multi-country and multi-tenant payroll and employer cost calculation framework separating country-specific statutory tax/social rules from core code.
 
-- **[PolicyEngine (`PolicyEngine/policyengine-core`)](https://github.com/PolicyEngine/policyengine-core)** [![GitHub stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-core?style=social&color=white)](https://github.com/PolicyEngine/policyengine-core/stargazers)  
+- **[PolicyEngine (`PolicyEngine/policyengine-core`)](https://github.com/PolicyEngine/policyengine-core)** [![GitHub_Stars](https://img.shields.io/github/stars/PolicyEngine/policyengine-core?style=social&color=white)](https://github.com/PolicyEngine/policyengine-core/stargazers)  
   Open-source tax and benefit microsimulation platform modeling statutory income taxes, payroll taxes, and social contributions across multiple countries.
 
 > **💡 Frameworks for building custom systems:** Combine **OpenFisca** or **PayrollEngine** (statutory tax & employer social security rules) with **Frankfurter** (real-time multi-currency FX conversion), **PostgreSQL + NocoDB** (country labor law & EOR fee tables), and **Appsmith** or **Streamlit** for a complete, sovereign Global Hiring Cost Calculator.
